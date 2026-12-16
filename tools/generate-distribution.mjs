@@ -124,6 +124,11 @@ async function main() {
         fs.copyFileSync(src, dest)
         mods.push(modModule(dest, `${PAGES_BASE}/files/mods/required/${encodeURIComponent(path.basename(src))}`))
     }
+    // 받아 둔 외부 jar(재배포 허용분)는 files/mods/bundled/ 에 넣어 두면 그대로 자체 호스팅
+    const bundledDir = path.join(repoRoot, 'files', 'mods', 'bundled')
+    for (const f of fs.existsSync(bundledDir) ? fs.readdirSync(bundledDir).filter(f => f.endsWith('.jar')) : []) {
+        mods.push(modModule(path.join(bundledDir, f), `${PAGES_BASE}/files/mods/bundled/${encodeURIComponent(f)}`))
+    }
     for (const url of EXTERNAL_MODS) {
         mods.push(modModule(await download(url, path.join(cacheDir, 'mods', fileOf(url))), url))
     }

@@ -146,6 +146,17 @@
           }
         },
         {
+          "id": "nr-donation-1.4.4-fabric+mc1.21.11",
+          "name": "NR-Donation-1.4.4-fabric+mc1.21.11.jar",
+          "type": "File",
+          "artifact": {
+            "size": 78632006,
+            "MD5": "6bacd2c1b9b10facb710bd74d82112ed",
+            "path": "mods/NR-Donation-1.4.4-fabric+mc1.21.11.jar",
+            "url": "https://inin7674.github.io/ttingel-distribution/files/mods/bundled/NR-Donation-1.4.4-fabric%2Bmc1.21.11.jar"
+          }
+        },
+        {
           "id": "fabric-api-0.141.6+1.21.11",
           "name": "fabric-api-0.141.6+1.21.11.jar",
           "type": "File",
