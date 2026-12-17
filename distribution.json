@@ -146,6 +146,17 @@
           }
         },
         {
+          "id": "jcef78-override-143.0.0",
+          "name": "jcef78-override-143.0.0.jar",
+          "type": "File",
+          "artifact": {
+            "size": 540,
+            "MD5": "6707dbe7b38b4ad7872ecda5db6d1cda",
+            "path": "mods/jcef78-override-143.0.0.jar",
+            "url": "https://inin7674.github.io/ttingel-distribution/files/mods/bundled/jcef78-override-143.0.0.jar"
+          }
+        },
+        {
           "id": "nr-donation-1.4.4-fabric+mc1.21.11",
           "name": "NR-Donation-1.4.4-fabric+mc1.21.11.jar",
           "type": "File",

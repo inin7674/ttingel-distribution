@@ -5,7 +5,7 @@
 - `distribution.json` — Helios 규격 배포 목록 (런처가 시작할 때 받음)
 - `files/mods/required/` — 우리 모드(chanframework-client, chan-dialogue-client, WebGUI). 생성기가 로컬 빌드에서 복사
 - `repo/versions/` — Fabric 로더 프로필
-- `files/mods/bundled/` — 받아서 함께 배포하는 외부 모드(재배포 허용분). 지금: NR-Donation(라이선스상 런처 형태 배포 허용)
+- `files/mods/bundled/` — 받아서 함께 배포하는 외부 모드(재배포 허용분). 지금: NR-Donation(라이선스상 런처 형태 배포 허용, 수정 금지), jcef78-override(우리 빈 자리 모드: NR 안의 옛 jcef 78.1이 Rinku와 충돌해 게임이 꺼지는 걸 막음. 원본 tools/jcef-shim/)
 - Fabric API·Simple Voice Chat·Rinku는 원본 주소(Fabric maven·Modrinth)에서 바로 받음
 
 ## 갱신
