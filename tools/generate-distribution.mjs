@@ -46,8 +46,18 @@ const LOCAL_MODS = [
 // 외부 모드: 원본 주소에서 바로 받게 한다 (재배포하지 않음)
 const EXTERNAL_MODS = [
     'https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.141.6+1.21.11/fabric-api-0.141.6+1.21.11.jar',
-    'https://cdn.modrinth.com/data/9eGKb6K1/versions/arpQQSyx/voicechat-fabric-1.21.11-2.6.27.jar', // 서버 2.6.27 과 맞춤
+    'https://cdn.modrinth.com/data/9eGKb6K1/versions/uaXPjKjo/voicechat-fabric-1.21.11-2.6.28.jar', // 보이스챗 (서버 2.6.27과 호환)
     'https://cdn.modrinth.com/data/bQhBuv7x/versions/Jka5IbZi/rinku_fabric_3.0.4_MC_1.21.11.jar', // WebGUI 화면(CEF)
+    'https://cdn.modrinth.com/data/pZ2wrerK/versions/MihTQKr8/emotecraft-fabric-for-MC1.21.11-3.2.0-b.build.176.jar', // 감정표현
+    'https://cdn.modrinth.com/data/ha1mEyJS/versions/u2wJ7Ums/PlayerAnimationLibFabric-1.1.13%2Bmc.1.21.11.jar', // 감정표현에 필요
+    'https://cdn.modrinth.com/data/lfHFW1mp/versions/6Np0S5K2/journeymap-fabric-1.21.11-6.0.0.jar', // 미니맵
+    'https://cdn.modrinth.com/data/AANobbMI/versions/YDluZZCl/sodium-fabric-0.8.15%2Bmc1.21.11.jar', // 최적화 (Iris에 필요)
+    'https://cdn.modrinth.com/data/YL57xq9U/versions/ka9PDlsN/iris-fabric-1.10.8%2Bmc1.21.11.jar', // 쉐이더 켜기
+]
+// 리소스팩·쉐이더: 원본 주소, 받는 폴더
+const EXTERNAL_PACKS = [
+    ['https://cdn.modrinth.com/data/ftExzRDs/versions/5NZj5xwi/MoreVisibleOres.zip', 'resourcepacks'], // 광석 잘 보이게
+    ['https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip', 'shaderpacks'], // 쉐이더
 ]
 // ================
 
@@ -79,9 +89,9 @@ async function libraryModule(lib) {
     return { id: lib.name, name: lib.name.split(':').slice(1).join(' '), type: 'Library', artifact: { size: sizeOf(local), MD5: md5(local), url } }
 }
 
-function modModule(local, url) {
+function modModule(local, url, dir = 'mods') {
     const fileName = path.basename(local)
-    return { id: fileName.replace(/\.jar$/, '').toLowerCase(), name: fileName, type: 'File', artifact: { size: sizeOf(local), MD5: md5(local), path: `mods/${fileName}`, url } }
+    return { id: fileName.replace(/\.jar$/, '').toLowerCase(), name: fileName, type: 'File', artifact: { size: sizeOf(local), MD5: md5(local), path: `${dir}/${fileName}`, url } }
 }
 
 async function main() {
@@ -131,6 +141,10 @@ async function main() {
     }
     for (const url of EXTERNAL_MODS) {
         mods.push(modModule(await download(url, path.join(cacheDir, 'mods', fileOf(url))), url))
+    }
+
+    for (const [url, dir] of EXTERNAL_PACKS) {
+        mods.push({ ...modModule(await download(url, path.join(cacheDir, dir, fileOf(url))), url, dir), id: fileOf(url).toLowerCase() })
     }
 
     const distribution = {

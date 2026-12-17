@@ -179,14 +179,14 @@
           }
         },
         {
-          "id": "voicechat-fabric-1.21.11-2.6.27",
-          "name": "voicechat-fabric-1.21.11-2.6.27.jar",
+          "id": "voicechat-fabric-1.21.11-2.6.28",
+          "name": "voicechat-fabric-1.21.11-2.6.28.jar",
           "type": "File",
           "artifact": {
-            "size": 5609606,
-            "MD5": "118f0a698ba598fdc7cdb0ebb36c28ca",
-            "path": "mods/voicechat-fabric-1.21.11-2.6.27.jar",
-            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/arpQQSyx/voicechat-fabric-1.21.11-2.6.27.jar"
+            "size": 5609608,
+            "MD5": "282034e35ae18b781cd07098b15b765f",
+            "path": "mods/voicechat-fabric-1.21.11-2.6.28.jar",
+            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/uaXPjKjo/voicechat-fabric-1.21.11-2.6.28.jar"
           }
         },
         {
@@ -198,6 +198,83 @@
             "MD5": "a5cd845d7cff722c1eade232fa702362",
             "path": "mods/rinku_fabric_3.0.4_MC_1.21.11.jar",
             "url": "https://cdn.modrinth.com/data/bQhBuv7x/versions/Jka5IbZi/rinku_fabric_3.0.4_MC_1.21.11.jar"
+          }
+        },
+        {
+          "id": "emotecraft-fabric-for-mc1.21.11-3.2.0-b.build.176",
+          "name": "emotecraft-fabric-for-MC1.21.11-3.2.0-b.build.176.jar",
+          "type": "File",
+          "artifact": {
+            "size": 898718,
+            "MD5": "a0f4ab88819356d7e359bc7aee0af541",
+            "path": "mods/emotecraft-fabric-for-MC1.21.11-3.2.0-b.build.176.jar",
+            "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/MihTQKr8/emotecraft-fabric-for-MC1.21.11-3.2.0-b.build.176.jar"
+          }
+        },
+        {
+          "id": "playeranimationlibfabric-1.1.13+mc.1.21.11",
+          "name": "PlayerAnimationLibFabric-1.1.13+mc.1.21.11.jar",
+          "type": "File",
+          "artifact": {
+            "size": 394419,
+            "MD5": "0184ef8b1ef847c95683d6ec541f5615",
+            "path": "mods/PlayerAnimationLibFabric-1.1.13+mc.1.21.11.jar",
+            "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/u2wJ7Ums/PlayerAnimationLibFabric-1.1.13%2Bmc.1.21.11.jar"
+          }
+        },
+        {
+          "id": "journeymap-fabric-1.21.11-6.0.0",
+          "name": "journeymap-fabric-1.21.11-6.0.0.jar",
+          "type": "File",
+          "artifact": {
+            "size": 4193594,
+            "MD5": "12674a4335e7374dee92139991aba90a",
+            "path": "mods/journeymap-fabric-1.21.11-6.0.0.jar",
+            "url": "https://cdn.modrinth.com/data/lfHFW1mp/versions/6Np0S5K2/journeymap-fabric-1.21.11-6.0.0.jar"
+          }
+        },
+        {
+          "id": "sodium-fabric-0.8.15+mc1.21.11",
+          "name": "sodium-fabric-0.8.15+mc1.21.11.jar",
+          "type": "File",
+          "artifact": {
+            "size": 1915377,
+            "MD5": "2ba033fdedef0e81e9e0eb4851f3859d",
+            "path": "mods/sodium-fabric-0.8.15+mc1.21.11.jar",
+            "url": "https://cdn.modrinth.com/data/AANobbMI/versions/YDluZZCl/sodium-fabric-0.8.15%2Bmc1.21.11.jar"
+          }
+        },
+        {
+          "id": "iris-fabric-1.10.8+mc1.21.11",
+          "name": "iris-fabric-1.10.8+mc1.21.11.jar",
+          "type": "File",
+          "artifact": {
+            "size": 2807718,
+            "MD5": "ecb9537a4d3ad512c602b36e32399baa",
+            "path": "mods/iris-fabric-1.10.8+mc1.21.11.jar",
+            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/ka9PDlsN/iris-fabric-1.10.8%2Bmc1.21.11.jar"
+          }
+        },
+        {
+          "id": "morevisibleores.zip",
+          "name": "MoreVisibleOres.zip",
+          "type": "File",
+          "artifact": {
+            "size": 1250838,
+            "MD5": "d04145a39f55d46fbcb4c3d4825d140f",
+            "path": "resourcepacks/MoreVisibleOres.zip",
+            "url": "https://cdn.modrinth.com/data/ftExzRDs/versions/5NZj5xwi/MoreVisibleOres.zip"
+          }
+        },
+        {
+          "id": "complementaryunbound_r5.10.1.zip",
+          "name": "ComplementaryUnbound_r5.10.1.zip",
+          "type": "File",
+          "artifact": {
+            "size": 567670,
+            "MD5": "304deb5d517e994e5d8745a641b8e850",
+            "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
+            "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip"
           }
         }
       ]
