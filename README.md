@@ -20,5 +20,5 @@ node tools/generate-distribution.mjs
 git add -A ; git commit -m "배포 갱신" ; git push
 ```
 
-환경변수: `BASE_URL`(배포 주소, 기본 `https://inin7674.github.io/ttingel-distribution`), `SERVER_ADDRESS`(런처가 바로 접속할 주소, 기본 `127.0.0.1:25565`).
+환경변수: `BASE_URL`(배포 주소, 기본 `https://inin7674.github.io/ttingel-distribution`), `SERVER_ADDRESS`(런처가 바로 접속할 주소, 기본 `ddingel.mcv.kr:25565`).
 모드 목록·버전은 `tools/generate-distribution.mjs` 위쪽 설정에서 바꿉니다.

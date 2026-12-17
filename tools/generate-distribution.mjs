@@ -8,7 +8,7 @@
 //
 // 실행: node tools/generate-distribution.mjs
 //   BASE_URL: 배포 주소 (기본 GitHub Pages. 로컬 시험은 http://127.0.0.1:8090)
-//   SERVER_ADDRESS: 런처가 바로 접속할 주소 (기본 127.0.0.1:25565)
+//   SERVER_ADDRESS: 런처가 바로 접속할 주소 (기본 ddingel.mcv.kr:25565)
 // 이후 저장소를 push 하면 GitHub Pages 로 배포됨.
 
 import { createHash } from 'node:crypto'
@@ -27,7 +27,7 @@ const SERVER = {
     description: '띵엘체류기 공식 모드팩',
     icon: '',
     version: '1.0.0',
-    address: process.env.SERVER_ADDRESS || '127.0.0.1:25565', // TODO: 실서버 Velocity 주소
+    address: process.env.SERVER_ADDRESS || 'ddingel.mcv.kr:25565', // 실서버 Velocity 주소(호스팅 도메인)
     autoconnect: true,
 }
 const JAVA_OPTIONS = {
