@@ -128,8 +128,8 @@
           "name": "chan-dialogue-client-0.2.2.jar",
           "type": "File",
           "artifact": {
-            "size": 21321639,
-            "MD5": "d451db7389ae68cf1d30eec5f6998e4c",
+            "size": 21321963,
+            "MD5": "91789c79683bf08bcfd683848398201f",
             "path": "mods/chan-dialogue-client-0.2.2.jar",
             "url": "https://inin7674.github.io/ttingel-distribution/files/mods/required/chan-dialogue-client-0.2.2.jar"
           }
@@ -143,28 +143,6 @@
             "MD5": "2b04aa926a5ab75d9e7ac4a51eaa7e26",
             "path": "mods/webgui-fabric-1.8.1+mc1.21.11.jar",
             "url": "https://inin7674.github.io/ttingel-distribution/files/mods/required/webgui-fabric-1.8.1%2Bmc1.21.11.jar"
-          }
-        },
-        {
-          "id": "jcef78-override-143.0.0",
-          "name": "jcef78-override-143.0.0.jar",
-          "type": "File",
-          "artifact": {
-            "size": 540,
-            "MD5": "6707dbe7b38b4ad7872ecda5db6d1cda",
-            "path": "mods/jcef78-override-143.0.0.jar",
-            "url": "https://inin7674.github.io/ttingel-distribution/files/mods/bundled/jcef78-override-143.0.0.jar"
-          }
-        },
-        {
-          "id": "nr-donation-1.4.4-fabric+mc1.21.11",
-          "name": "NR-Donation-1.4.4-fabric+mc1.21.11.jar",
-          "type": "File",
-          "artifact": {
-            "size": 78632006,
-            "MD5": "6bacd2c1b9b10facb710bd74d82112ed",
-            "path": "mods/NR-Donation-1.4.4-fabric+mc1.21.11.jar",
-            "url": "https://inin7674.github.io/ttingel-distribution/files/mods/bundled/NR-Donation-1.4.4-fabric%2Bmc1.21.11.jar"
           }
         },
         {
