@@ -234,6 +234,17 @@
           }
         },
         {
+          "id": "koreanpatch-fabric-1.9.7+mc1.21.11",
+          "name": "koreanpatch-fabric-1.9.7+mc1.21.11.jar",
+          "type": "File",
+          "artifact": {
+            "size": 722694,
+            "MD5": "8e2fa2273839759dae9910592505372c",
+            "path": "mods/koreanpatch-fabric-1.9.7+mc1.21.11.jar",
+            "url": "https://cdn.modrinth.com/data/qyulnpBL/versions/XvMKTtl3/koreanpatch-fabric-1.9.7%2Bmc1.21.11.jar"
+          }
+        },
+        {
           "id": "morevisibleores.zip",
           "name": "MoreVisibleOres.zip",
           "type": "File",

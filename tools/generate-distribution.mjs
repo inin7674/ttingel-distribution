@@ -53,6 +53,7 @@ const EXTERNAL_MODS = [
     'https://cdn.modrinth.com/data/lfHFW1mp/versions/6Np0S5K2/journeymap-fabric-1.21.11-6.0.0.jar', // 미니맵
     'https://cdn.modrinth.com/data/AANobbMI/versions/YDluZZCl/sodium-fabric-0.8.15%2Bmc1.21.11.jar', // 최적화 (Iris에 필요)
     'https://cdn.modrinth.com/data/YL57xq9U/versions/ka9PDlsN/iris-fabric-1.10.8%2Bmc1.21.11.jar', // 쉐이더 켜기
+    'https://cdn.modrinth.com/data/qyulnpBL/versions/XvMKTtl3/koreanpatch-fabric-1.9.7%2Bmc1.21.11.jar', // 한글 채팅 입력
 ]
 // 리소스팩·쉐이더: 원본 주소, 받는 폴더
 const EXTERNAL_PACKS = [
