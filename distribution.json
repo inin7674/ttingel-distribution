@@ -36,7 +36,7 @@
               "type": "VersionManifest",
               "artifact": {
                 "size": 3451,
-                "MD5": "2e7e162b86a8ab6f0cdfb8a5dcb49586",
+                "MD5": "bf777ad5dd04a1f1e5c1ded15d39cad5",
                 "url": "https://inin7674.github.io/ttingel-distribution/repo/versions/fabric-loader-0.19.5-1.21.11/fabric-loader-0.19.5-1.21.11.json"
               }
             },
@@ -124,14 +124,14 @@
           }
         },
         {
-          "id": "chan-dialogue-client-0.2.10",
-          "name": "chan-dialogue-client-0.2.10.jar",
+          "id": "chan-dialogue-client-0.2.11",
+          "name": "chan-dialogue-client-0.2.11.jar",
           "type": "File",
           "artifact": {
-            "size": 21374311,
-            "MD5": "d44d13fdf35df1107b209d28864e11c5",
-            "path": "mods/chan-dialogue-client-0.2.10.jar",
-            "url": "https://inin7674.github.io/ttingel-distribution/files/mods/required/chan-dialogue-client-0.2.10.jar"
+            "size": 21378904,
+            "MD5": "bb4e1b55b8604c87bbc19036743b8bf7",
+            "path": "mods/chan-dialogue-client-0.2.11.jar",
+            "url": "https://inin7674.github.io/ttingel-distribution/files/mods/required/chan-dialogue-client-0.2.11.jar"
           }
         },
         {
