@@ -139,8 +139,8 @@
           "name": "webgui-fabric-1.8.1+mc1.21.11.jar",
           "type": "File",
           "artifact": {
-            "size": 961098,
-            "MD5": "2b04aa926a5ab75d9e7ac4a51eaa7e26",
+            "size": 961246,
+            "MD5": "c48deab6793488a13d8ed63101166672",
             "path": "mods/webgui-fabric-1.8.1+mc1.21.11.jar",
             "url": "https://inin7674.github.io/ttingel-distribution/files/mods/required/webgui-fabric-1.8.1%2Bmc1.21.11.jar"
           }
