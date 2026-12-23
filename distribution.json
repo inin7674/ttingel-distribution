@@ -124,14 +124,14 @@
           }
         },
         {
-          "id": "chan-dialogue-client-0.2.11",
-          "name": "chan-dialogue-client-0.2.11.jar",
+          "id": "chan-dialogue-client-0.2.12",
+          "name": "chan-dialogue-client-0.2.12.jar",
           "type": "File",
           "artifact": {
-            "size": 21378904,
-            "MD5": "bb4e1b55b8604c87bbc19036743b8bf7",
-            "path": "mods/chan-dialogue-client-0.2.11.jar",
-            "url": "https://inin7674.github.io/ttingel-distribution/files/mods/required/chan-dialogue-client-0.2.11.jar"
+            "size": 21380110,
+            "MD5": "b16c957069883f483353203f888510d7",
+            "path": "mods/chan-dialogue-client-0.2.12.jar",
+            "url": "https://inin7674.github.io/ttingel-distribution/files/mods/required/chan-dialogue-client-0.2.12.jar"
           }
         },
         {
