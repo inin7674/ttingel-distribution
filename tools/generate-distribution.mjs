@@ -40,7 +40,7 @@ const modRoot = path.resolve(repoRoot, '..')
 // 우리 모드: 로컬 빌드 결과를 복사해 자체 호스팅 (빌드 후 이 스크립트를 다시 돌리면 갱신)
 const LOCAL_MODS = [
     'chan-project/chanframework-client/build/libs/chanframework-client-0.1.1.jar',
-    'chan-project/chan-dialogue-client/build/libs/chan-dialogue-client-0.2.13.jar',
+    'chan-project/chan-dialogue-client/build/libs/chan-dialogue-client-0.2.14.jar',
     'webgui-fork/webgui/versions/1.21.11-fabric/build/libs/webgui-fabric-1.8.1+mc1.21.11.jar',
 ]
 // 외부 모드: 원본 주소에서 바로 받게 한다 (재배포하지 않음)
